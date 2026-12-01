@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>信長とChatGPT</title>
+<style>
+  html, body { margin: 0; background: #000; color: #eee; font-family: "IPAPGothic", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif; }
+  body.capture { overflow: hidden; }
+  #stage { position: relative; transform-origin: 0 0; }
+  #stage canvas { position: absolute; left: 0; top: 0; }
+  #ui { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: none; gap: 8px; align-items: center; background: rgba(0,0,0,.6); padding: 8px 12px; border-radius: 12px; }
+  body.play #ui { display: flex; }
+  #ui button { min-width: 44px; min-height: 44px; font-size: 16px; border-radius: 8px; border: 1px solid #666; background: #222; color: #fff; }
+  #ui input { width: 40vw; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../node_modules/three/build/three.module.js", "three/addons/": "../node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="ui">
+  <button id="play" type="button">▶ 再生</button>
+  <input id="seek" type="range" min="0" max="30" step="0.0333" value="0" aria-label="再生位置">
+  <span id="time">0.0s</span>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

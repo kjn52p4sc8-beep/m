@@ -1,0 +1,17 @@
+{
+  "name": "nobunaga-chatgpt-short",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "縦型3Dブロックアニメ『もしも織田信長が、ChatGPTで本能寺の変を先に知ったら』の制作ソース",
+  "scripts": {
+    "audio": "node scripts/make-audio.mjs",
+    "preview": "node scripts/render.mjs --preview",
+    "stills": "node scripts/render.mjs --stills",
+    "render": "node scripts/render.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}
